@@ -56,12 +56,12 @@ flutter pub get
 
 Aplikasi ini menggunakan Supabase sebagai backend. Ikuti langkah berikut:
 
-#### 3a. Buat Project Supabase
+#### a. Buat Project Supabase
 1. Buka [https://supabase.com](https://supabase.com) dan login
 2. Klik **"New project"**, isi nama project dan pilih region **Southeast Asia (Singapore)**
 3. Tunggu project selesai dibuat
 
-#### 3b. Buat Tabel Database
+#### b. Buat Tabel Database
 Buka **SQL Editor** di dashboard Supabase, jalankan query berikut:
 
 ```sql
@@ -82,7 +82,7 @@ using (true)
 with check (true);
 ```
 
-#### 3c. Buat Storage Bucket
+#### c. Buat Storage Bucket
 1. Di sidebar Supabase, klik **Storage** → **New bucket**
 2. Nama bucket: `sparepart-images`
 3. Aktifkan **Public bucket**
@@ -97,11 +97,11 @@ using (bucket_id = 'sparepart-images')
 with check (bucket_id = 'sparepart-images');
 ```
 
-#### 3d. Ambil URL & API Key
+#### d. Ambil URL & API Key
 1. Di sidebar Supabase, klik **Settings** → **API**
 2. Salin **Project URL** dan **anon public key**
 
-#### 3e. Isi Konfigurasi di Kode
+#### e. Isi Konfigurasi di Kode
 
 Buka file `lib/main.dart`, cari bagian ini dan **ganti dengan URL dan key milikmu**:
 
